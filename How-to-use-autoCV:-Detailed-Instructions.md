@@ -30,4 +30,4 @@ Now, click on `cv.tex` and update the cv with your particulars
 
 # Step 7: Share your CV
 
-Your CV will be available at htpps://username.github.io/repo_name/cv.pdf
+Your CV will be available at https://username.github.io/repo_name/cv.pdf
