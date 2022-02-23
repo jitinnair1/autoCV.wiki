@@ -22,7 +22,7 @@ Now, click on `cv.tex` and update the cv with your particulars
 
 # Step 5: Set GitHub pages source to `build` branch under Settings -> Pages
 
-![](https://i.imgur.com/jRaxMNz.png)
+![](https://i.imgur.com/VaN0pSi.png)
 
 # Step 6: Your site should now be published
 
