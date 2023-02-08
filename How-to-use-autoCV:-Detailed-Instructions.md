@@ -6,7 +6,11 @@
 
 ![](https://i.imgur.com/6OynR0e.png)
 
-# Step 3: Edit your `cv.tex` file
+# Step 3: Give the workflow `write` permissions for your repo. Settings -> Actions -> General
+
+![](https://i.imgur.com/O0YAQIY.png)
+
+# Step 4: Edit your `cv.tex` file
 
 You will see the initial commit in your copy of the repository:
 
@@ -16,18 +20,18 @@ Now, click on `cv.tex` and update the cv with your particulars
 
 ![](https://i.imgur.com/R5DWbWd.png)
 
-# Step 4: Commit your changes to `cv.tex`
+# Step 5: Commit your changes to `cv.tex`
 
 ![](https://i.imgur.com/jRaxMNz.png)
 
-# Step 5: Set GitHub pages source to `build` branch under Settings -> Pages
+# Step 6: Set GitHub pages source to `build` branch under Settings -> Pages
 
 ![](https://i.imgur.com/VaN0pSi.png)
 
-# Step 6: Your site should now be published
+# Step 7: Your site should now be published
 
 ![](https://i.imgur.com/t9I4c8V.png)
 
-# Step 7: Share your CV
+# Step 8: Share your CV
 
 Your CV will be available at https://username.github.io/repo_name/cv.pdf
