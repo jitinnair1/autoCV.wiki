@@ -12,7 +12,7 @@ Create a CNAME entry for your repo under `Settings -> Pages -> Custom Domain`
 
 # Step 3: Modify the `index.html` file
 
-Modify the `index.html` which is in the build branch of the repo. Modify the URL as shown here. Let's say you want the subdomain to be `cv.your-name.com` the URL here would become `https://cv.your-name.com/cv.pdf`
+Modify the `index.html` which is in the `build` branch of the `autoCV` repo. Modify the URL as shown here. Let's say you want the subdomain to be `cv.your-name.com` the URL here would become `https://cv.your-name.com/cv.pdf`
 
 <img width="1236" alt="Screenshot 2023-04-17 at 7 12 49 PM" src="https://user-images.githubusercontent.com/2485715/232502626-9bd25bf4-b6cd-436e-82e0-17a7a5a951c8.png">
 
