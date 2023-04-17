@@ -6,9 +6,10 @@ Register an easy to remember URL for your CV. Else if you already have a domain 
 
 # Step 2: Add custom domain to your repo 
 
-Create a CNAME entry for your repo under `Settings -> Pages -> Custom Domain`
+Create a CNAME entry for your repo by modifying the `CNAME` file in the `main` branch. This file should only contain the custom domain like `cv.your-name.com`. Add the URL like this:
 
-<img width="1277" alt="image" src="https://user-images.githubusercontent.com/2485715/232500927-38bd1f76-0664-40ec-96b6-deca605bdb2e.png">
+<img width="1196" alt="Screenshot 2023-04-17 at 11 11 14 PM" src="https://user-images.githubusercontent.com/2485715/232566911-5f3bc8a5-d301-4e72-8e7e-b80d830e5d6a.png">
+
 
 # Step 3: Modify the `index.html` file
 
