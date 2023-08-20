@@ -24,6 +24,10 @@ Now, click on `cv.tex` and update the cv with your particulars
 
 ![](https://i.imgur.com/jRaxMNz.png)
 
+Optionally, you can modify the `index.html` in a similar manner file to add a Title and Description for the CV which may be useful in the link preview or for SEO.
+
+![](https://github.com/jitinnair1/autoCV/assets/2485715/3fbab728-639b-4a7f-998a-b6264d7a5858)
+
 # Step 6: Set GitHub pages source to `build` branch under Settings -> Pages
 
 ![](https://i.imgur.com/VaN0pSi.png)
